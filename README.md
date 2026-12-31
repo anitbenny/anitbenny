@@ -14,7 +14,7 @@ My academic journey started with B.Sc. Cyber Forensics and continues with M.Sc. 
 
 A Sepolia-based payment DApp connecting Solidity smart contracts with ChatGPT through an authenticated MCP connector. Explores controlled agent spending, wallet authorization, and transaction confirmation workflows.
 
-### 🛡️ AppShield | Application Security Assessment
+### 🛡️ [AppShield | Application Security Assessment](https://github.com/sajan-pb/Appshield)
 
 A SAST + DAST application security assessment platform. My contribution focused on developing the DAST module, implementing web application security checks and making vulnerability findings easier to understand and remediate.
 
@@ -22,15 +22,15 @@ A SAST + DAST application security assessment platform. My contribution focused 
 
 Exploring endpoint attack paths using precondition/postcondition logic and evidence-driven attack graph analysis. Distinguishing observed, inferred and assumed evidence to build more reliable attack paths. Still evolving.
 
-### 📡 IoMT Message Integrity | Secure Communication
+### 📡 [IoMT Message Integrity | Secure Communication](https://github.com/Amal-N47h/Crypto_Framework)
 
 A message integrity verification module for MQTT-based IoMT communication. My contribution focused on SHA-256 hashing and ECDSA-based verification to support message integrity.
 
-### 🔐 ConsentGuard | Privacy & Consent Enforcement
+### 🔐 [ConsentGuard | Privacy & Consent Enforcement](https://github.com/anitbenny/ConsentGuard)
 
 Exploring purpose-specific consent enforcement and revocation using cryptographic verification, with a focus on India's DPDP framework.
 
-### ☁️ Fine-Grained Data Deletion | Cloud Security Research
+### ☁️ [Fine-Grained Data Deletion | Cloud Security Research](https://github.com/anitbenny/FineGrainedDataDeletionScheme)
 
 B.Sc. Project  on developing an efficient, publicly verifiable fine-grained data deletion scheme for cloud computing, focusing on verifiable deletion assurance and data privacy.
 
